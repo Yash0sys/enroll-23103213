@@ -11,7 +11,7 @@ interface Props {
 
 export function PriorityControls({ n, setN, typeFilter, setTypeFilter, unreadOnly, setUnreadOnly }: Props) {
   return (
-    <Box display="flex" gap={2} mb={3} flexWrap="wrap" alignItems="center">
+    <Box sx={{ display: 'flex', gap: 2, mb: 3, flexWrap: 'wrap', alignItems: 'center' }}>
       <FormControl size="small" sx={{ minWidth: 120 }}>
         <InputLabel>Top N</InputLabel>
         <Select

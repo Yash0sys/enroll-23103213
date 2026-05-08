@@ -12,11 +12,11 @@ export default function Home() {
 
   return (
     <Container maxWidth="md" sx={{ py: 4 }}>
-      <Box display="flex" justifyContent="space-between" alignItems="center" mb={4}>
+      <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mb: 4 }}>
         <Typography variant="h4" component="h1">
           All Notifications
         </Typography>
-        <Box display="flex" gap={2}>
+        <Box sx={{ display: 'flex', gap: 2 }}>
           <Button variant="outlined" onClick={refresh} disabled={loading}>
             Refresh
           </Button>
@@ -29,7 +29,7 @@ export default function Home() {
       {error && <Alert severity="error" sx={{ mb: 3 }}>{error}</Alert>}
       
       {loading ? (
-        <Box display="flex" justifyItems="center" mt={4}>
+        <Box sx={{ display: 'flex', justifyContent: 'center', mt: 4 }}>
           <CircularProgress />
         </Box>
       ) : (

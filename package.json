@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "jest --testRegex \"test_priority.ts$\"",
+    "start": "ts-node stage1/priority_inbox/src/fetchNotifications.ts --simulate --top 10 --out top10.json",
+    "simulate": "ts-node stage1/priority_inbox/src/simulateStream.ts"
   },
   "keywords": [],
   "author": "",

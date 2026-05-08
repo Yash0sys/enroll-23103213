@@ -38,3 +38,6 @@ Outputs are saved in the `logs/` folder and `top10.json` in the root.
 - **Timestamp Format**: We assume ISO 8601 strings, parsed in UTC to ensure deterministic comparisons.
 - **401/403 Handling**: The fetcher handles authentication errors by saving the full response to `API_error.txt`.
 - **Rate Limits**: Simulated delays or retry mechanisms would be needed for production if the API enforces rate limits.
+
+## Stage 2: Frontend Architecture
+Implemented a Next.js + React UI using Material UI components. The min-heap logic was moved to a React hook useNotifications.ts which handles priority logic (O(N log k)), type filtering, and persisting viewedIDs to localStorage. The UI supports viewing Top-N priority messages with instant updates via the processStream function.

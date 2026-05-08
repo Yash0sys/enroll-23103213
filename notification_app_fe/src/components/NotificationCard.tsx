@@ -18,8 +18,8 @@ export function NotificationCard({ notification, isNew, onMarkViewed }: Props) {
   return (
     <Card variant="outlined" sx={{ mb: 2, bgcolor: isNew ? 'background.paper' : '#f5f5f5' }}>
       <CardContent>
-        <Box display="flex" justifyContent="space-between" alignItems="center" mb={1}>
-          <Box display="flex" alignItems="center" gap={1}>
+        <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mb: 1 }}>
+          <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
             <Badge color="error" variant="dot" invisible={!isNew}>
               <Chip 
                 label={notification.Type} 

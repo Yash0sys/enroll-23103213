@@ -21,7 +21,7 @@ export default function PriorityPage() {
 
   return (
     <Container maxWidth="md" sx={{ py: 4 }}>
-      <Typography variant="h4" component="h1" mb={4}>
+      <Typography variant="h4" component="h1" sx={{ mb: 4 }}>
         Priority Inbox
       </Typography>
 
@@ -37,7 +37,7 @@ export default function PriorityPage() {
       {error && <Alert severity="error" sx={{ mb: 3 }}>{error}</Alert>}
       
       {loading ? (
-        <Box display="flex" justifyItems="center" mt={4}>
+        <Box sx={{ display: 'flex', justifyContent: 'center', mt: 4 }}>
           <CircularProgress />
         </Box>
       ) : (
