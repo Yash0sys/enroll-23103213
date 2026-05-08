@@ -1,0 +1,9 @@
+[INFO] 2026-05-08T10:16:42.455Z - Starting simulation of streaming updates... 
+[INFO] 2026-05-08T10:16:42.457Z - Initial fetch completed [{"previousIDs":["4","2","3","1"]}]
+[INFO] 2026-05-08T10:16:42.461Z - Applying batch 1 
+[INFO] 2026-05-08T10:16:42.461Z - Top 10 changes after batch 1 [{"previousIDs":["4","2","3","1"],"newIDs":["5","4","2","3","1"]}]
+[INFO] 2026-05-08T10:16:42.463Z - Applying batch 2 
+[INFO] 2026-05-08T10:16:42.463Z - Top 10 changes after batch 2 [{"previousIDs":["5","4","2","3","1"],"newIDs":["5","4","2","7","3","6","1"]}]
+[INFO] 2026-05-08T10:16:42.464Z - Applying batch 3 
+[INFO] 2026-05-08T10:16:42.465Z - Top 10 changes after batch 3 [{"previousIDs":["5","4","2","7","3","6","1"],"newIDs":["8","5","4","2","7","3","6","1"]}]
+[INFO] 2026-05-08T10:16:42.466Z - Simulation completed. 

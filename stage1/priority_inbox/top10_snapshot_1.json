@@ -1,0 +1,37 @@
+[
+  {
+    "ID": "5",
+    "Type": "Placement",
+    "Message": "Final round",
+    "Timestamp": "2026-05-08T12:00:00Z",
+    "priority_score": 3
+  },
+  {
+    "ID": "4",
+    "Type": "Placement",
+    "Message": "Interview scheduled",
+    "Timestamp": "2026-05-08T11:00:00Z",
+    "priority_score": 3
+  },
+  {
+    "ID": "2",
+    "Type": "Placement",
+    "Message": "Offer letter",
+    "Timestamp": "2026-05-07T12:00:00Z",
+    "priority_score": 3
+  },
+  {
+    "ID": "3",
+    "Type": "Result",
+    "Message": "Midterm scores out",
+    "Timestamp": "2026-05-08T09:00:00Z",
+    "priority_score": 2
+  },
+  {
+    "ID": "1",
+    "Type": "Event",
+    "Message": "Hackathon tomorrow",
+    "Timestamp": "2026-05-08T10:00:00Z",
+    "priority_score": 1
+  }
+]
